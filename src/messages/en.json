@@ -288,7 +288,9 @@
     "footer_line": "ENGINEERING WHAT’S NEXT",
     "motion_on": "MOTION: ON",
     "motion_off": "MOTION: OFF",
-    "motion_label": "Toggle motion"
+    "motion_label": "Toggle motion",
+    "nav_leadership": "Leadership",
+    "footer_leadership": "Leadership"
   },
   "home": {
     "hero": {
@@ -642,5 +644,57 @@
     "published": "Published",
     "reading": "Reading time",
     "author": "Author"
+  },
+  "leadership": {
+    "meta_title": "Leadership",
+    "meta_desc": "The people who run Nexora Technology, a software company in Ho Chi Minh City.",
+    "crumb": "Leadership",
+    "status": "Leadership / 02 people",
+    "title_1": "The people behind",
+    "title_2": "every commitment.",
+    "lead": "Two people run Nexora Technology from Ho Chi Minh City. One leads direction and client relationships, the other leads operations and delivery.",
+    "team_marker": "Leadership team",
+    "view": "View profile",
+    "strip_title": "The people leading Nexora",
+    "strip_all": "See all",
+    "meta_role": "Role",
+    "meta_company": "Company",
+    "meta_since": "At Nexora since",
+    "meta_location": "Based in",
+    "location": "Ho Chi Minh City",
+    "intro": "About",
+    "connect": "Connect",
+    "others": "Also leading Nexora",
+    "link_linkedin": "LinkedIn",
+    "link_facebook": "Facebook",
+    "link_email": "Email",
+    "link_website": "Personal website",
+    "cta_title": "Have a project to discuss?",
+    "cta_desc": "Tell us what your business needs.",
+    "cta_btn": "Start a project",
+    "people": {
+      "dang-nhat-duy": {
+        "role": "CEO · Co-founder",
+        "job_title": "Chief Executive Officer",
+        "focus": "[One line on what this person leads at Nexora.]",
+        "lead": "[One or two sentences introducing this person. Also used as the Google description.]",
+        "opening": "[Opening line.]",
+        "bio": [
+          "[Paragraph 1: role at Nexora.]",
+          "[Paragraph 2: earlier experience.]"
+        ]
+      },
+      "trinh-ngoc-luong-nguyen": {
+        "role": "COO · Co-founder",
+        "job_title": "Chief Operations Officer",
+        "focus": "[One line on what this person leads at Nexora.]",
+        "lead": "[One or two sentences introducing this person. Also used as the Google description.]",
+        "opening": "[Opening line.]",
+        "bio": [
+          "[Paragraph 1: role at Nexora.]",
+          "[Paragraph 2: earlier experience.]"
+        ]
+      }
+    }
   }
 }

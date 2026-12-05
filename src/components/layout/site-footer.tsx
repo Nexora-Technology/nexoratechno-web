@@ -18,6 +18,7 @@ export default function SiteFooter() {
           <a href={`${home}#expertise`}>{t('footer_services')}</a>
           <a href={`${home}#models`}>{t('footer_models')}</a>
           <Link href="/case-studies">{t('footer_cases')}</Link>
+          <Link href="/leadership">{t('footer_leadership')}</Link>
           <Link href="/blog">{t('footer_blog')}</Link>
           <Link href="/careers">{t('footer_careers')}</Link>
         </div>

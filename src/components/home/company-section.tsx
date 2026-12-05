@@ -1,4 +1,5 @@
 import { useTranslations } from 'next-intl';
+import LeaderStrip from '@/components/leadership/leader-strip';
 import { rich } from './rich';
 
 const TECH = [
@@ -63,6 +64,7 @@ export default function CompanySection() {
                 </div>
               ))}
             </div>
+            <LeaderStrip />
           </div>
         </div>
       </section>

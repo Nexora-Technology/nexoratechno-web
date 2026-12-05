@@ -288,7 +288,9 @@
     "footer_line": "ENGINEERING WHAT’S NEXT",
     "motion_on": "MOTION: ON",
     "motion_off": "MOTION: OFF",
-    "motion_label": "Tắt/bật chuyển động"
+    "motion_label": "Tắt/bật chuyển động",
+    "nav_leadership": "Lãnh đạo",
+    "footer_leadership": "Lãnh đạo"
   },
   "home": {
     "hero": {
@@ -642,5 +644,57 @@
     "published": "Ngày đăng",
     "reading": "Thời gian đọc",
     "author": "Tác giả"
+  },
+  "leadership": {
+    "meta_title": "Ban lãnh đạo",
+    "meta_desc": "Những người điều hành Nexora Technology, công ty phần mềm tại TP. Hồ Chí Minh.",
+    "crumb": "Leadership",
+    "status": "Ban lãnh đạo / 02 người",
+    "title_1": "Người đứng sau",
+    "title_2": "mỗi cam kết.",
+    "lead": "Hai người điều hành Nexora Technology từ TP. Hồ Chí Minh. Một người lo định hướng và khách hàng, một người lo vận hành và bàn giao.",
+    "team_marker": "Ban lãnh đạo",
+    "view": "Xem hồ sơ",
+    "strip_title": "Những người dẫn dắt",
+    "strip_all": "Xem tất cả",
+    "meta_role": "Chức vụ",
+    "meta_company": "Công ty",
+    "meta_since": "Tại Nexora từ",
+    "meta_location": "Làm việc tại",
+    "location": "TP. Hồ Chí Minh",
+    "intro": "Giới thiệu",
+    "connect": "Kết nối",
+    "others": "Lãnh đạo khác",
+    "link_linkedin": "LinkedIn",
+    "link_facebook": "Facebook",
+    "link_email": "Email",
+    "link_website": "Website cá nhân",
+    "cta_title": "Có dự án cần bàn?",
+    "cta_desc": "Kể cho chúng tôi nghe về điều doanh nghiệp bạn đang cần.",
+    "cta_btn": "Bắt đầu dự án",
+    "people": {
+      "dang-nhat-duy": {
+        "role": "CEO · Đồng sáng lập",
+        "job_title": "Chief Executive Officer",
+        "focus": "[Một câu về việc phụ trách ở Nexora: định hướng công ty, giải pháp, quan hệ khách hàng.]",
+        "lead": "[Một hai câu tóm tắt về người này. Câu này cũng là mô tả trên Google.]",
+        "opening": "[Câu mở đầu nổi bật.]",
+        "bio": [
+          "[Đoạn 1: vai trò ở Nexora.]",
+          "[Đoạn 2: kinh nghiệm trước đây.]"
+        ]
+      },
+      "trinh-ngoc-luong-nguyen": {
+        "role": "COO · Đồng sáng lập",
+        "job_title": "Chief Operations Officer",
+        "focus": "[Một câu về việc phụ trách ở Nexora: vận hành dự án, nhân sự, tiến độ bàn giao.]",
+        "lead": "[Một hai câu tóm tắt về người này. Câu này cũng là mô tả trên Google.]",
+        "opening": "[Câu mở đầu nổi bật.]",
+        "bio": [
+          "[Đoạn 1: vai trò ở Nexora.]",
+          "[Đoạn 2: kinh nghiệm trước đây.]"
+        ]
+      }
+    }
   }
 }

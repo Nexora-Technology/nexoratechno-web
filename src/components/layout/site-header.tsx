@@ -40,6 +40,7 @@ export default function SiteHeader() {
     { href: anchor('about'), label: t('nav_about') },
   ];
   const pages = [
+    { href: '/leadership', label: t('nav_leadership') },
     { href: '/blog', label: t('nav_journal') },
     { href: '/careers', label: t('nav_careers') },
   ];

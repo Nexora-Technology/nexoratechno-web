@@ -1,0 +1,336 @@
+/* Leadership listing, profile and home strip. Builds on subpages.css tokens. */
+
+/* Portrait: real 4:5 photo, or a monogram block until it is added */
+.lead-portrait {
+  display: block;
+  width: 100%;
+  /* The img height attribute would otherwise win over the ratio. */
+  height: auto;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  border-radius: 2px;
+  background: #1d2220;
+}
+.lead-portrait.is-empty {
+  position: relative;
+  overflow: hidden;
+}
+.lead-portrait.is-empty::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: repeating-linear-gradient(115deg, transparent 0 46px, #ffffff0d 46px 47px);
+}
+.lead-portrait.is-empty .mono {
+  position: absolute;
+  top: 6%;
+  left: 8%;
+  color: #8f978f;
+}
+.lead-portrait.is-empty b {
+  position: absolute;
+  left: 8%;
+  bottom: 7%;
+  font: 500 clamp(40px, 6vw, 88px) / 1 var(--display);
+  letter-spacing: -0.05em;
+  color: var(--gold);
+}
+.lead-portrait.is-thumb {
+  width: 40px;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: #e9e3d3;
+}
+.lead-portrait.is-thumb.is-empty::before {
+  background: none;
+}
+.lead-portrait.is-thumb b {
+  inset: 0;
+  display: grid;
+  place-items: center;
+  font-size: 17px;
+  color: var(--gold-ink);
+}
+
+/* Mono labels read as uppercase markers, like the home section markers */
+.lead-marker,
+.lead-role,
+.lead-alt,
+.lead-hero-alt,
+.lead-chapter > h2,
+.lead-links .mono,
+.lead-other .mono,
+.lead-strip-head,
+.lead-strip-row .mono {
+  text-transform: uppercase;
+}
+
+/* Listing */
+.lead-marker {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  padding-top: 14px;
+  border-top: 1px solid var(--line);
+  color: var(--muted);
+  margin-bottom: clamp(36px, 5vw, 64px);
+}
+.lead-people {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(24px, 5vw, 80px);
+}
+.lead-card:nth-child(2) {
+  margin-top: min(9vw, 140px);
+}
+.lead-card .lead-portrait {
+  transition: transform 0.5s cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+.lead-card:hover .lead-portrait {
+  transform: scale(1.015);
+}
+.lead-role {
+  margin-top: 22px;
+  color: var(--gold-ink);
+}
+.lead-card h2 {
+  margin-top: 8px;
+  font: 500 clamp(32px, 3.6vw, 54px) / 1.05 var(--display);
+  letter-spacing: -0.04em;
+}
+.lead-alt {
+  margin-top: 6px;
+  color: var(--muted);
+}
+.lead-focus {
+  margin-top: 14px;
+  max-width: 44ch;
+  color: var(--muted);
+}
+.lead-more {
+  display: inline-flex;
+  gap: 10px;
+  margin-top: 18px;
+  padding-bottom: 4px;
+  border-bottom: 1px solid currentColor;
+  font-weight: 500;
+}
+.lead-more span,
+.lead-strip-more span,
+.lead-arrow {
+  display: inline-block;
+  transition: transform 0.3s;
+}
+.lead-card:hover .lead-more span,
+.lead-strip-row:hover .lead-strip-more span,
+.lead-other:hover .lead-arrow {
+  transform: translate(3px, -3px);
+}
+
+/* Profile hero: text left, portrait right, meta strip across */
+.sub-hero.lead-hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1.35fr) minmax(0, 0.65fr);
+  column-gap: clamp(28px, 5vw, 80px);
+  align-items: end;
+}
+.lead-hero > * {
+  grid-column: 1;
+}
+.lead-hero > .sub-hero-top,
+.lead-hero > .sub-meta {
+  grid-column: 1 / -1;
+}
+.lead-hero > .lead-portrait {
+  grid-column: 2;
+  grid-row: 2 / span 3;
+}
+.lead-hero .sub-title {
+  font-size: clamp(44px, 6.6vw, 104px);
+  overflow-wrap: normal;
+}
+.lead-hero-alt {
+  margin-top: 18px;
+  color: #b3bbb4;
+}
+
+/* Profile body */
+.lead-chapter {
+  display: grid;
+  grid-template-columns: minmax(0, 0.35fr) minmax(0, 1fr);
+  gap: clamp(24px, 5vw, 80px);
+  padding-top: 18px;
+  border-top: 1px solid var(--line);
+}
+.lead-chapter + .lead-chapter {
+  margin-top: clamp(56px, 7vw, 100px);
+}
+.lead-chapter > h2 {
+  font-weight: 400;
+  color: var(--muted);
+}
+.lead-bio p {
+  max-width: 62ch;
+  font-size: clamp(17px, 1.35vw, 20px);
+  line-height: 1.7;
+}
+.lead-bio p + p {
+  margin-top: 1.1em;
+}
+.lead-bio .lead-opening {
+  font: 500 clamp(24px, 2.3vw, 34px) / 1.3 var(--display);
+  letter-spacing: -0.03em;
+}
+.lead-links a {
+  display: grid;
+  grid-template-columns: minmax(0, 0.4fr) minmax(0, 1fr) auto;
+  gap: 16px;
+  align-items: baseline;
+  padding: 20px 0;
+  border-bottom: 1px solid var(--line);
+  transition: color 0.25s, padding 0.25s;
+}
+.lead-links a:first-child {
+  padding-top: 4px;
+}
+.lead-links a:hover {
+  color: var(--gold-ink);
+  padding-left: 8px;
+}
+.lead-links .mono {
+  color: var(--muted);
+}
+.lead-links strong {
+  font: 500 clamp(20px, 2vw, 28px) / 1.3 var(--display);
+  letter-spacing: -0.03em;
+  overflow-wrap: anywhere;
+}
+.lead-others {
+  display: grid;
+  gap: 12px;
+}
+.lead-other {
+  display: grid;
+  grid-template-columns: 72px minmax(0, 1fr) auto;
+  gap: 24px;
+  align-items: center;
+  padding: 20px;
+  background: #e9e3d3;
+  border-radius: 2px;
+}
+.lead-other .lead-portrait.is-thumb {
+  width: 72px;
+  background: var(--paper);
+}
+.lead-other .mono {
+  color: var(--gold-ink);
+}
+.lead-other h3 {
+  margin-top: 4px;
+  font: 500 clamp(22px, 2vw, 28px) / 1.2 var(--display);
+  letter-spacing: -0.03em;
+}
+.lead-arrow {
+  font-size: 28px;
+  color: var(--gold-ink);
+}
+
+/* Home page strip, inside the section 07 copy column */
+.lead-strip {
+  /* Sits at the column bottom when the art beside it is taller. */
+  margin-top: auto;
+  padding-top: 36px;
+}
+.lead-strip-head {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid var(--line);
+  color: var(--muted);
+}
+.lead-strip-head a:hover {
+  color: var(--accent);
+}
+.lead-strip-row {
+  display: grid;
+  grid-template-columns: 40px minmax(0, 1fr) auto;
+  gap: 16px;
+  align-items: center;
+  padding: 12px 0;
+  border-bottom: 1px solid var(--line);
+}
+.lead-strip-row h3 {
+  font: 500 17px / 1.25 var(--display);
+  letter-spacing: -0.02em;
+}
+.lead-strip-row .mono {
+  font-size: 10px;
+  color: var(--accent);
+}
+.lead-strip-more {
+  font-size: 13px;
+  color: var(--muted);
+  white-space: nowrap;
+}
+.lead-strip-row:hover .lead-strip-more {
+  color: var(--accent);
+}
+
+@media (max-width: 760px) {
+  .lead-people,
+  .sub-hero.lead-hero,
+  .lead-chapter {
+    grid-template-columns: 1fr;
+  }
+  .lead-card:nth-child(2) {
+    margin-top: 0;
+  }
+  .lead-hero > .lead-portrait {
+    grid-column: 1;
+    grid-row: 2;
+    width: 52%;
+    margin-top: 28px;
+  }
+  .lead-hero .sub-title {
+    margin-top: 28px;
+  }
+  .lead-links a {
+    grid-template-columns: minmax(0, 1fr) auto;
+  }
+  .lead-links a .mono {
+    grid-column: 1 / -1;
+  }
+  .lead-other {
+    grid-template-columns: 56px minmax(0, 1fr);
+  }
+  .lead-other .lead-portrait.is-thumb {
+    width: 56px;
+  }
+  .lead-other .lead-arrow {
+    display: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .lead-portrait,
+  .lead-more span,
+  .lead-strip-more span,
+  .lead-arrow,
+  .lead-links a {
+    transition: none !important;
+  }
+  .lead-card:hover .lead-portrait {
+    transform: none;
+  }
+}
+.motion-off .lead-portrait,
+.motion-off .lead-more span,
+.motion-off .lead-strip-more span,
+.motion-off .lead-arrow,
+.motion-off .lead-links a {
+  transition: none !important;
+}
+.motion-off .lead-card:hover .lead-portrait {
+  transform: none;
+}

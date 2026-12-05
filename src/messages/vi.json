@@ -647,12 +647,12 @@
   },
   "leadership": {
     "meta_title": "Ban lãnh đạo",
-    "meta_desc": "Những người điều hành Nexora Technology, công ty phần mềm tại TP. Hồ Chí Minh.",
+    "meta_desc": "Hai nhà đồng sáng lập điều hành Nexora Technology, công ty phần mềm tại TP. Hồ Chí Minh.",
     "crumb": "Leadership",
     "status": "Ban lãnh đạo / 02 người",
     "title_1": "Người đứng sau",
     "title_2": "mỗi cam kết.",
-    "lead": "Hai người điều hành Nexora Technology từ TP. Hồ Chí Minh. Một người lo định hướng và khách hàng, một người lo vận hành và bàn giao.",
+    "lead": "Nexora Technology do hai nhà đồng sáng lập điều hành từ TP. Hồ Chí Minh. Công ty thành lập tháng 8/2025.",
     "team_marker": "Ban lãnh đạo",
     "view": "Xem hồ sơ",
     "strip_title": "Những người dẫn dắt",
@@ -676,23 +676,24 @@
       "dang-nhat-duy": {
         "role": "CEO · Đồng sáng lập",
         "job_title": "Chief Executive Officer",
-        "focus": "[Một câu về việc phụ trách ở Nexora: định hướng công ty, giải pháp, quan hệ khách hàng.]",
-        "lead": "[Một hai câu tóm tắt về người này. Câu này cũng là mô tả trên Google.]",
-        "opening": "[Câu mở đầu nổi bật.]",
+        "focus": "Làm việc trực tiếp với khách về phạm vi, giải pháp và hợp đồng. Định hướng công ty.",
+        "lead": "Đặng Nhật Duy là CEO và đồng sáng lập Nexora Technology. Xuất thân là kỹ sư phần mềm, anh làm việc với khách hàng từ tư vấn giải pháp đến bàn giao dự án.",
+        "opening": "Khi bàn dự án với Nexora, bạn làm việc trực tiếp với Duy, người hiểu cả yêu cầu kỹ thuật lẫn bài toán kinh doanh và chịu trách nhiệm về những gì Nexora cam kết với bạn.",
         "bio": [
-          "[Đoạn 1: vai trò ở Nexora.]",
-          "[Đoạn 2: kinh nghiệm trước đây.]"
+          "Duy bắt đầu làm kỹ sư phần mềm từ năm 2022, chủ yếu với .NET, React, hệ thống nhúng và IoT. Năm 2024, anh lên Lead Software Engineer kiêm Project Manager, thiết kế kiến trúc và dẫn dự án từ khâu đề xuất giải pháp đến bàn giao. Anh đã dẫn hơn 10 dự án trong y tế, logistics, ERP và AI, trước khi cùng Trịnh Ngọc Lương Nguyên thành lập Nexora vào tháng 8/2025.",
+          "Làm việc với Duy, khách hàng có một đầu mối duy nhất cho phạm vi, giải pháp, tiến độ và điều khoản hợp đồng. Anh cùng đội kỹ thuật chốt phương án triển khai và xử lý các vấn đề phát sinh.",
+          "Khi tư vấn, Duy trình bày các phương án, nói rõ ưu điểm, hạn chế và rủi ro của từng phương án, rồi đưa ra khuyến nghị kèm lý do. Anh muốn khách hàng hiểu rõ phạm vi, chi phí và những đánh đổi trước khi quyết định triển khai.",
+          "Ngoài dự án khách hàng, Duy dẫn mảng nghiên cứu AI, robotics và drone tại Nexora. Với dự án có ứng dụng AI hoặc thị giác máy tính, anh cùng đội kỹ thuật chọn hướng tiếp cận."
         ]
       },
       "trinh-ngoc-luong-nguyen": {
         "role": "COO · Đồng sáng lập",
         "job_title": "Chief Operations Officer",
-        "focus": "[Một câu về việc phụ trách ở Nexora: vận hành dự án, nhân sự, tiến độ bàn giao.]",
-        "lead": "[Một hai câu tóm tắt về người này. Câu này cũng là mô tả trên Google.]",
-        "opening": "[Câu mở đầu nổi bật.]",
+        "focus": "Vận hành công ty: tiến độ và chất lượng các dự án, phân bổ nhân sự, quy trình nội bộ.",
+        "lead": "Đồng sáng lập và Giám đốc vận hành (COO) của Nexora Technology từ tháng 8/2025. Nguyên phụ trách tiến độ, chất lượng các dự án và vận hành nội bộ.",
         "bio": [
-          "[Đoạn 1: vai trò ở Nexora.]",
-          "[Đoạn 2: kinh nghiệm trước đây.]"
+          "Nguyên cùng Đặng Nhật Duy thành lập Nexora Technology vào tháng 8/2025.",
+          "Ở vai trò COO, anh chịu trách nhiệm để các dự án giao đúng hạn và đúng chất lượng. Anh phân người vào từng dự án, theo dõi để khách nhận báo cáo tiến độ đều đặn, và quản lý phần vận hành nội bộ như nhân sự và quy trình làm việc."
         ]
       }
     }

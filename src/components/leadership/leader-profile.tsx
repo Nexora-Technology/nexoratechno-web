@@ -55,7 +55,8 @@ export default async function LeaderProfile({ locale, leader }: { locale: string
         <div className="lead-chapter">
           <h2 className="mono">01 / {t('intro')}</h2>
           <div className="lead-bio">
-            <p className="lead-opening">{own('opening')}</p>
+            {/* Optional headline line; profiles without one skip it. */}
+            {t.has(`people.${leader.slug}.opening`) && <p className="lead-opening">{own('opening')}</p>}
             {bio.map((paragraph) => (
               <p key={paragraph}>{paragraph}</p>
             ))}

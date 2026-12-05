@@ -10,9 +10,9 @@ interface Props {
   params: Promise<{ locale: string; slug: string }>;
 }
 
-// Profiles live in code; any other slug is a 404.
-export const dynamicParams = false;
-
+// Profiles live in code; an unknown slug hits notFound() below. Not using
+// `dynamicParams = false`: after the post-deploy revalidatePath('/', 'layout')
+// Next regenerates these pages as a missing fallback and caches a 404.
 export function generateStaticParams() {
   return routing.locales.flatMap((locale) => LEADERS.map(({ slug }) => ({ locale, slug })));
 }

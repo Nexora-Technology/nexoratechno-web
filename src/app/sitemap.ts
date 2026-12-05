@@ -1,5 +1,6 @@
 import type { MetadataRoute } from 'next';
 import { wpClient } from '@/lib/wordpress';
+import { LEADERS, leaderPath } from '@/lib/leadership';
 
 // Built at build time, WordPress is unreachable and the sitemap froze with no
 // content URLs; render per request so it always reflects what WordPress has.
@@ -9,7 +10,7 @@ const SITE_URL = 'https://nexoratechno.com';
 
 // Real routes only. about/services/process/contact are in-page anchors on the
 // home route (not standalone pages), so they must NOT appear as sitemap URLs.
-const STATIC_PAGES = ['', '/blog', '/careers', '/case-studies'];
+const STATIC_PAGES = ['', '/blog', '/careers', '/case-studies', '/leadership'];
 
 type Entry = { slug: string; modifiedGmt: string };
 
@@ -94,5 +95,11 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     },
   ]);
 
-  return [...staticEntries, ...blogEntries, ...careerEntries, ...caseStudyEntries];
+  // Profiles live in code, not WordPress.
+  const leaderEntries: MetadataRoute.Sitemap = LEADERS.flatMap(({ slug }) => [
+    { url: `${SITE_URL}/vi${leaderPath(slug)}`, lastModified: now, changeFrequency: 'monthly' as const, priority: 0.6 },
+    { url: `${SITE_URL}${leaderPath(slug)}`, lastModified: now, changeFrequency: 'monthly' as const, priority: 0.7 },
+  ]);
+
+  return [...staticEntries, ...blogEntries, ...careerEntries, ...caseStudyEntries, ...leaderEntries];
 }

@@ -6,7 +6,8 @@ import { Providers } from '@/components/providers/providers';
 import { Be_Vietnam_Pro, DM_Sans, IBM_Plex_Mono } from 'next/font/google';
 import SiteHeader from '@/components/layout/site-header';
 import SiteFooter from '@/components/layout/site-footer';
-import { buildAlternates, localePath, OG_IMAGES, LOGO_URL } from '@/lib/seo';
+import { buildAlternates, localePath, OG_IMAGES, LOGO_URL, SITE_URL } from '@/lib/seo';
+import { LEADERS, personId } from '@/lib/leadership';
 import { getWordPressSiteIcons } from '@/lib/wordpress-site-icon';
 import '@/app/globals.css';
 
@@ -107,11 +108,14 @@ export default async function LocaleLayout({ children, params }: LocaleLayoutPro
   const jsonLd = {
     '@context': 'https://schema.org',
     '@type': 'Organization',
+    '@id': `${SITE_URL}/#organization`,
     name: 'Nexora Technology Co., Ltd.',
     url: 'https://nexoratechno.com',
     logo: LOGO_URL,
     description: 'Software company in Ho Chi Minh City — web development, mobile apps, IoT, and legacy migration.',
     foundingDate: '2025',
+    // Same ids as the Person blocks on the leadership profiles.
+    founder: LEADERS.map((l) => ({ '@type': 'Person', '@id': personId(l.slug, SITE_URL), name: l.name })),
     address: {
       '@type': 'PostalAddress',
       streetAddress: '17/5 Tân Thuận Tây, Khu phố 34, Phường Tân Thuận',

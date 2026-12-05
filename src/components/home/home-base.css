@@ -858,9 +858,11 @@
   display: grid;
   grid-template-columns: 1fr 1fr;
   gap: 10%;
-  align-items: center;
+  /* Art and copy share top and bottom edges; the art never drops below its 0.9 ratio. */
+  align-items: stretch;
 }
 .about-art {
+  width: 100%;
   aspect-ratio: 0.9;
   background: #303b2e;
   color: #e1e5d4;
@@ -909,6 +911,10 @@
   position: absolute;
   inset: 0;
   background: linear-gradient(0deg, #303b2e88, transparent);
+}
+.about-copy {
+  display: flex;
+  flex-direction: column;
 }
 .about-copy h2 {
   font-size: clamp(30px, 3.5vw, 54px);

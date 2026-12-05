@@ -14,12 +14,14 @@ interface Props {
   /** Long titles (detail pages) use the smaller type scale. */
   compact?: boolean;
   lead?: string;
+  /** Extra class for pages that lay the hero out differently (e.g. profile with portrait). */
+  className?: string;
   children?: ReactNode;
 }
 
-export default function SubHero({ crumbs, status, title, compact, lead, children }: Props) {
+export default function SubHero({ crumbs, status, title, compact, lead, className, children }: Props) {
   return (
-    <section className="sub-hero">
+    <section className={className ? `sub-hero ${className}` : 'sub-hero'}>
       <div className="sub-hero-top mono">
         <nav className="sub-crumbs" aria-label="Breadcrumb">
           <ol>

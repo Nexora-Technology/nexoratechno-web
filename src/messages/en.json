@@ -288,7 +288,9 @@
     "footer_line": "ENGINEERING WHAT’S NEXT",
     "motion_on": "MOTION: ON",
     "motion_off": "MOTION: OFF",
-    "motion_label": "Toggle motion"
+    "motion_label": "Toggle motion",
+    "nav_leadership": "Leadership",
+    "footer_leadership": "Leadership"
   },
   "home": {
     "hero": {
@@ -642,5 +644,58 @@
     "published": "Published",
     "reading": "Reading time",
     "author": "Author"
+  },
+  "leadership": {
+    "meta_title": "Leadership",
+    "meta_desc": "The two co-founders who run Nexora Technology, a software company in Ho Chi Minh City.",
+    "crumb": "Leadership",
+    "status": "Leadership / 02 people",
+    "title_1": "Leadership",
+    "title_2": "team.",
+    "lead": "The people who run Nexora Technology day to day, set the company's direction and work with the delivery teams on client projects.",
+    "team_marker": "Leadership team",
+    "view": "View profile",
+    "strip_title": "The people leading Nexora",
+    "strip_all": "See all",
+    "meta_role": "Role",
+    "meta_company": "Company",
+    "meta_since": "At Nexora since",
+    "meta_location": "Based in",
+    "location": "Ho Chi Minh City",
+    "intro": "About",
+    "connect": "Connect",
+    "others": "Also leading Nexora",
+    "link_linkedin": "LinkedIn",
+    "link_facebook": "Facebook",
+    "link_email": "Email",
+    "link_website": "Personal website",
+    "cta_title": "Have a project to discuss?",
+    "cta_desc": "Tell us what your business needs.",
+    "cta_btn": "Start a project",
+    "people": {
+      "dang-nhat-duy": {
+        "role": "CEO · Co-founder",
+        "job_title": "Chief Executive Officer",
+        "focus": "Works directly with clients on scope, solution and contract. Sets the company direction.",
+        "lead": "Richard Dang (Đặng Nhật Duy) is CEO and co-founder of Nexora Technology. A former software engineer, he works with clients from consulting to delivery.",
+        "opening": "When you discuss a project with Nexora, you work directly with Duy, who understands both the technical requirements and the business problem, and who answers for what Nexora commits to you.",
+        "bio": [
+          "Duy started as a software engineer in 2022, mostly in .NET, React, embedded systems and IoT. From 2024 he was Lead Software Engineer and Project Manager, designing the architecture and leading projects from the solution proposal to delivery. He led more than 10 projects in healthcare, logistics, ERP and AI before founding Nexora with Trinh Ngoc Luong Nguyen in August 2025.",
+          "Working with Duy, clients have a single point of contact for scope, solution, timeline and contract terms. He agrees the delivery approach with the engineering team and deals with issues as they come up.",
+          "When he advises, Duy presents the options, spells out the strengths, limits and risks of each, then gives his recommendation and the reasons for it. He wants clients to understand the scope, the cost and the trade-offs before they decide to go ahead.",
+          "Beyond client projects, Duy leads Nexora's research into AI, robotics and drones. On projects that use AI or computer vision, he chooses the approach together with the engineering team."
+        ]
+      },
+      "trinh-ngoc-luong-nguyen": {
+        "role": "COO · Co-founder",
+        "job_title": "Chief Operations Officer",
+        "focus": "Runs operations: project delivery and quality, staffing and internal processes.",
+        "lead": "Co-founder and Chief Operations Officer of Nexora Technology since August 2025. Nguyen is responsible for project delivery, quality and internal operations.",
+        "bio": [
+          "Nguyen founded Nexora Technology together with Dang Nhat Duy in August 2025.",
+          "As COO he is responsible for projects shipping on time and at the agreed quality. He assigns people to each project, makes sure clients get regular progress reports, and runs internal operations such as HR and working processes."
+        ]
+      }
+    }
   }
 }

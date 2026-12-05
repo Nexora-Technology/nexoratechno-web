@@ -39,6 +39,8 @@
   width: 40px;
   aspect-ratio: 1;
   border-radius: 50%;
+  /* Square crop of a 4:5 portrait: keep the head, drop the bottom. */
+  object-position: 50% 0;
   background: #e9e3d3;
 }
 .lead-portrait.is-thumb.is-empty::before {

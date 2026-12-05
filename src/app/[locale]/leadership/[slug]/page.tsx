@@ -27,7 +27,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const title = `${names} — ${t(`people.${slug}.role`).split(' · ')[0]}, Nexora Technology`;
   const description = t(`people.${slug}.lead`);
   const images = leader.photo
-    ? [{ url: `${SITE_URL}${leader.photo}`, width: 1200, height: 1500, alt: leader.name }]
+    ? [{ url: `${SITE_URL}${leader.photo}`, alt: leader.name }]
     : OG_IMAGES;
   return {
     title: { absolute: title },

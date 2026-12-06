@@ -33,7 +33,7 @@ export const LEADERS: Leader[] = [
     name: 'Trịnh Ngọc Lương Nguyên',
     altName: 'Luong Nguyen',
     initials: 'TLN',
-    photo: '/images/leadership/trinh-ngoc-luong-nguyen.jpg',
+    photo: '/images/leadership/trinh-ngoc-luong-nguyen-v2.jpg',
     since: 2025,
     email: 'tnlnguyen@nexoratechno.com',
     links: {},

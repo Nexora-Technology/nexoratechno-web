@@ -60,6 +60,12 @@ export default async function LeaderProfile({ locale, leader }: { locale: string
             {bio.map((paragraph) => (
               <p key={paragraph}>{paragraph}</p>
             ))}
+            {t.has(`people.${leader.slug}.quote`) && (
+              <blockquote className="lead-quote">
+                <p>“{own('quote')}”</p>
+                <cite className="mono">{leader.name}</cite>
+              </blockquote>
+            )}
           </div>
         </div>
         <div className="lead-chapter">

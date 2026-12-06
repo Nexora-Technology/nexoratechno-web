@@ -23,7 +23,7 @@ export const LEADERS: Leader[] = [
     name: 'Đặng Nhật Duy',
     altName: 'Richard Dang',
     initials: 'ĐND',
-    photo: '/images/leadership/dang-nhat-duy.jpg',
+    photo: '/images/leadership/dang-nhat-duy-v2.jpg',
     since: 2025,
     email: 'dnduy@nexoratechno.com',
     links: { linkedin: 'https://www.linkedin.com/in/dangnhatduy/', website: 'https://duynextgen.com' },

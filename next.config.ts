@@ -38,15 +38,24 @@ const renamedCaseStudySlugs: Record<string, string> = {
   'odoo-erp-dms-distributor-solution-design': 'odoo-erp-dms-distributor',
 };
 
+// Leadership profile slugs renamed after a name change.
+const renamedLeaderSlugs: Record<string, string> = {
+  'trinh-ngoc-luong-nguyen': 'patrick-thien-to',
+};
+
 const nextConfig: NextConfig = {
   reactStrictMode: true,
   output: 'standalone',
 
   async redirects() {
-    return Object.entries(renamedCaseStudySlugs).flatMap(([from, to]) =>
+    const renamed = [
+      ...Object.entries(renamedCaseStudySlugs).map(([from, to]) => ['case-studies', from, to]),
+      ...Object.entries(renamedLeaderSlugs).map(([from, to]) => ['leadership', from, to]),
+    ];
+    return renamed.flatMap(([section, from, to]) =>
       ['', '/vi'].map((prefix) => ({
-        source: `${prefix}/case-studies/${from}`,
-        destination: `${prefix}/case-studies/${to}`,
+        source: `${prefix}/${section}/${from}`,
+        destination: `${prefix}/${section}/${to}`,
         statusCode: 301 as const,
       })),
     );

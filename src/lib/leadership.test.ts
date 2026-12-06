@@ -5,7 +5,7 @@ import { LEADERS, leaderBySlug, leaderLinks, personId, personJsonLd } from './le
 const ORIGIN = 'https://nexoratechno.com';
 
 test('lists the two co-founders in display order', () => {
-  assert.deepEqual(LEADERS.map((l) => l.slug), ['dang-nhat-duy', 'trinh-ngoc-luong-nguyen']);
+  assert.deepEqual(LEADERS.map((l) => l.slug), ['dang-nhat-duy', 'patrick-thien-to']);
   assert.equal(leaderBySlug('dang-nhat-duy')?.name, 'Đặng Nhật Duy');
   assert.equal(leaderBySlug('nobody'), undefined);
 });

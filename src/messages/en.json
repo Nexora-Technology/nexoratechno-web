@@ -680,21 +680,22 @@
         "lead": "Richard Dang (Đặng Nhật Duy) is CEO and co-founder of Nexora Technology. A former software engineer, he works with clients from consulting to delivery.",
         "opening": "When you discuss a project with Nexora, you work directly with Duy, who understands both the technical requirements and the business problem, and who answers for what Nexora commits to you.",
         "bio": [
-          "Duy started as a software engineer in 2022, mostly in .NET, React, embedded systems and IoT. From 2024 he was Lead Software Engineer and Project Manager, designing the architecture and leading projects from the solution proposal to delivery. He led more than 10 projects in healthcare, logistics, ERP and AI before founding Nexora with Trinh Ngoc Luong Nguyen in August 2025.",
+          "Duy started as a software engineer in 2022, mostly in .NET, React, embedded systems and IoT. From 2024 he was Lead Software Engineer and Project Manager, designing the architecture and leading projects from the solution proposal to delivery. He led more than 10 projects in healthcare, logistics, ERP and AI before co-founding Nexora in August 2025.",
           "Working with Duy, clients have a single point of contact for scope, solution, timeline and contract terms. He agrees the delivery approach with the engineering team and deals with issues as they come up.",
           "When he advises, Duy presents the options, spells out the strengths, limits and risks of each, then gives his recommendation and the reasons for it. He wants clients to understand the scope, the cost and the trade-offs before they decide to go ahead.",
           "Beyond client projects, Duy leads Nexora's research into AI, robotics and drones. On projects that use AI or computer vision, he chooses the approach together with the engineering team."
-        ]
+        ],
+        "quote": "Before signing a contract, clients should know exactly what they are paying for and where the risks are."
       },
-      "trinh-ngoc-luong-nguyen": {
+      "patrick-thien-to": {
         "role": "COO · Co-founder",
         "job_title": "Chief Operations Officer",
         "focus": "Runs operations: project delivery and quality, staffing and internal processes.",
-        "lead": "Co-founder and Chief Operations Officer of Nexora Technology since August 2025. Nguyen is responsible for project delivery, quality and internal operations.",
+        "lead": "Co-founder and Chief Operations Officer of Nexora Technology since August 2025. Patrick is responsible for project delivery, quality and internal operations.",
         "bio": [
-          "Nguyen founded Nexora Technology together with Dang Nhat Duy in August 2025.",
           "As COO he is responsible for projects shipping on time and at the agreed quality. He assigns people to each project, makes sure clients get regular progress reports, and runs internal operations such as HR and working processes."
-        ]
+        ],
+        "quote": "Clients should never have to ask where their project stands. The progress report should arrive before the question."
       }
     }
   }

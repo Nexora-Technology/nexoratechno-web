@@ -586,6 +586,7 @@
       "invalid_name": "Please enter your name.",
       "invalid_email": "Please enter a valid email.",
       "invalid_message": "Please write at least 10 characters.",
+      "invalid_captcha": "Please complete the security check. If it does not load, email email@nexoratechno.com directly.",
       "form_title": "Tell us what’s next.",
       "ph_name": "Your full name",
       "ph_email": "you@company.com",

@@ -102,6 +102,11 @@
 #contact-form label:focus-within > span {
   color: #82631e;
 }
+/* Reserves the widget's height so the form does not jump when it loads. */
+#contact-form .contact-captcha {
+  min-height: 65px;
+  margin-bottom: 20px;
+}
 #contact-form .form-bottom {
   flex-direction: column-reverse;
   align-items: stretch;

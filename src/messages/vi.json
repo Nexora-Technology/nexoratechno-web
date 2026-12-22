@@ -586,6 +586,7 @@
       "invalid_name": "Vui lòng nhập tên.",
       "invalid_email": "Vui lòng nhập email hợp lệ.",
       "invalid_message": "Mô tả cần ít nhất 10 ký tự.",
+      "invalid_captcha": "Vui lòng hoàn tất bước xác minh bảo mật. Nếu ô xác minh không hiện, hãy email trực tiếp email@nexoratechno.com.",
       "form_title": "Kể về dự án của bạn.",
       "ph_name": "Nhập tên của bạn",
       "ph_email": "ban@congty.com",

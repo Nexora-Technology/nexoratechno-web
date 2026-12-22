@@ -1,6 +1,7 @@
 import { NextRequest, NextResponse } from 'next/server';
 import nodemailer from 'nodemailer';
 import { parseContact, contactEmailHtml, contactSubject } from '@/lib/contact';
+import { TURNSTILE_FIELD, TURNSTILE_SITE_KEY, verifyTurnstile } from '@/lib/turnstile';
 
 // CONTACT_DRY_RUN=1 renders the message without sending it (local development
 // and tests); never set it in production.
@@ -36,6 +37,14 @@ export async function POST(req: NextRequest) {
   const parsed = parseContact(body);
   if ('error' in parsed) {
     return NextResponse.json({ error: parsed.error }, { status: 400 });
+  }
+  if (TURNSTILE_SITE_KEY) {
+    const secret = process.env.TURNSTILE_SECRET_KEY;
+    // A missing secret is our misconfiguration: keep accepting enquiries rather than lose them.
+    if (!secret) console.error('[Contact API] TURNSTILE_SECRET_KEY is not set, captcha not verified');
+    else if (!(await verifyTurnstile((body as Record<string, unknown>)[TURNSTILE_FIELD], secret))) {
+      return NextResponse.json({ error: 'Captcha verification failed' }, { status: 403 });
+    }
   }
 
   try {

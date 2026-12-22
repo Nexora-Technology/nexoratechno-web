@@ -1,11 +1,23 @@
 'use client';
 
-import { useRef, useState, type FormEvent } from 'react';
-import { useTranslations } from 'next-intl';
+import { useEffect, useRef, useState, type FormEvent } from 'react';
+import Script from 'next/script';
+import { useLocale, useTranslations } from 'next-intl';
 import { BUDGETS, SERVICES } from '@/lib/contact';
+import { TURNSTILE_FIELD, TURNSTILE_SITE_KEY } from '@/lib/turnstile';
+
+declare global {
+  interface Window {
+    turnstile: {
+      render(container: HTMLElement, options: Record<string, unknown>): string;
+      reset(widgetId: string): void;
+      remove(widgetId: string): void;
+    };
+  }
+}
 
 type Status = 'idle' | 'sending' | 'success' | 'error';
-type Field = 'name' | 'email' | 'message';
+type Field = 'name' | 'email' | 'message' | 'captcha';
 
 export default function ContactForm() {
   const t = useTranslations('home.contact');
@@ -14,6 +26,27 @@ export default function ContactForm() {
   const [services, setServices] = useState<string[]>([]);
   const [status, setStatus] = useState<Status>('idle');
   const [invalid, setInvalid] = useState<Field | null>(null);
+  const locale = useLocale();
+  const captcha = useRef<HTMLDivElement>(null);
+  const captchaId = useRef<string | null>(null);
+  const [captchaReady, setCaptchaReady] = useState(false);
+
+  useEffect(() => {
+    if (!captchaReady || !captcha.current) return;
+    const id = window.turnstile.render(captcha.current, {
+      sitekey: TURNSTILE_SITE_KEY,
+      language: locale,
+      theme: 'light',
+      // 'flexible' never shrinks below 300px and would overflow narrow phones.
+      size: captcha.current.clientWidth < 300 ? 'compact' : 'flexible',
+      callback: () => setInvalid((field) => (field === 'captcha' ? null : field)),
+    });
+    captchaId.current = id;
+    return () => {
+      captchaId.current = null;
+      window.turnstile.remove(id);
+    };
+  }, [captchaReady, locale]);
 
   const toggleService = (service: string) =>
     setServices((list) => (list.includes(service) ? list.filter((s) => s !== service) : [...list, service]));
@@ -23,6 +56,7 @@ export default function ContactForm() {
     if (!String(data.get('name')).trim()) return 'name';
     if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(String(data.get('email')).trim())) return 'email';
     if (String(data.get('message')).trim().length < 10) return 'message';
+    if (TURNSTILE_SITE_KEY && !data.get(TURNSTILE_FIELD)) return 'captcha';
     return null;
   };
 
@@ -49,6 +83,9 @@ export default function ContactForm() {
       setServices([]);
     } catch {
       setStatus('error');
+    } finally {
+      // Tokens are single use: the next submit needs a new one.
+      if (captchaId.current) window.turnstile.reset(captchaId.current);
     }
   }
 
@@ -107,6 +144,16 @@ export default function ContactForm() {
         <textarea name="message" rows={4} placeholder={t('ph_message')} required maxLength={5000} aria-invalid={invalid === 'message'} />
       </label>
       <input className="contact-trap" name="website" tabIndex={-1} autoComplete="off" aria-hidden="true" />
+      {TURNSTILE_SITE_KEY && (
+        <>
+          <div className="contact-captcha" ref={captcha} />
+          <Script
+            src="https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit"
+            strategy="lazyOnload"
+            onReady={() => setCaptchaReady(true)}
+          />
+        </>
+      )}
       <div className="form-bottom">
         <span className="form-note" id="contact-form-note">{t('note')}</span>
         <button className="submit-button" type="submit" disabled={status === 'sending'} aria-busy={status === 'sending'}>

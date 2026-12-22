@@ -1,7 +1,7 @@
 // Cloudflare Turnstile captcha for the contact form.
 
 // Public by design and baked into the client bundle at build time. Empty turns the captcha off.
-export const TURNSTILE_SITE_KEY = process.env.NEXT_PUBLIC_TURNSTILE_SITE_KEY ?? '';
+export const TURNSTILE_SITE_KEY = process.env.NEXT_PUBLIC_TURNSTILE_SITE_KEY ?? '0x4AAAAAAG8OwwHZIWlZAfHi';
 
 /** Form field the widget writes its token into. */
 export const TURNSTILE_FIELD = 'cf-turnstile-response';
